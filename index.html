@@ -295,13 +295,9 @@
     <p class="price">$35 per hour<small>2-hour minimum &middot; no hidden fees</small></p>
     <p class="crew"><strong>$70 per hour</strong> &mdash; 2 people = twice as fast.</p>
     <p class="google-btns">
-      <a class="btn btn-big" href="tel:+14039758453">Call (403) 975-8453</a>
-      <a class="btn btn-big btn-ghost" href="sms:+14039758453?&amp;body=Hi!%20I%20need%20a%20handyman.%20">Text us</a>
-      <a class="btn btn-big btn-ghost" href="#book-form">Book Now</a>
-      <a class="btn btn-big btn-ghost" href="https://www.instagram.com/handyflash.ca" target="_blank" rel="noopener">Message on Instagram</a>
-      <a class="btn btn-big btn-ghost" href="https://www.google.com/maps?cid=9103868275780335645" target="_blank" rel="noopener">Find us on Google</a>
+      <a class="btn btn-big" href="#book-form">Book Now</a>
     </p>
-    <p style="color:var(--muted); margin-top:14px">Free quote &mdash; call or text <a href="tel:+14039758453" style="color:var(--accent);font-weight:700">(403) 975-8453</a> (text preferred). I usually reply within a few hours.</p>
+    <p style="color:var(--muted); margin-top:14px">Free quote — I usually reply within a few hours.</p>
   </div>
 </section>
 
@@ -382,10 +378,7 @@
 <section class="google-band">
   <div class="wrap">
     <p class="google-line"><span class="stars">★★★★★</span> <strong>5.0 on Google</strong> — we&rsquo;re on Google too. See our profile, photos and reviews there, or leave a review of your own — it really helps a small local business.</p>
-    <p class="google-btns">
-      <a class="btn" href="https://www.google.com/maps?cid=9103868275780335645" target="_blank" rel="noopener">Find us on Google</a>
-      <a class="btn btn-ghost" href="https://g.page/r/CR241WP2b1d-ECE/review" target="_blank" rel="noopener">Leave a Google review</a>
-    </p>
+    <p style="margin-top:12px"><a href="https://www.google.com/maps?cid=9103868275780335645" target="_blank" rel="noopener" style="color:var(--accent);font-size:.9rem">Find us on Google</a></p>
   </div>
 </section>
 
@@ -429,7 +422,6 @@
         <p style="margin-top:10px">Email: <a href="mailto:handyflash.ca@gmail.com" style="color:var(--accent)">handyflash.ca@gmail.com</a></p>
         <p class="google-btns" style="margin-top:18px">
           <a class="btn" href="#book-form">Book Now</a>
-          <a class="btn btn-ghost" href="https://www.instagram.com/handyflash.ca" target="_blank" rel="noopener">Message on Instagram</a>
         </p>
         <p style="margin-top:16px">Service area: Calgary, Airdrie, Okotoks, Cochrane, Chestermere, Canmore &amp; Banff</p>
       </div>
@@ -520,13 +512,15 @@ document.getElementById('quoteForm').addEventListener('submit',function(e){
   .catch(function(){btn.disabled=false;btn.textContent='Send — get my free quote';window.location.href='mailto:handyflash.ca@gmail.com?subject='+encodeURIComponent('Booking request — Handy Flash Services')+'&body='+encodeURIComponent('Name: '+f.name.value+'\nContact: '+f.contact.value+'\nService: '+f.service.value+'\nArea: '+f.area.value+'\nPreferred day: '+f.preferred_day.value+'\n\n'+f.message.value);});
 });
 </script>
-<div class="sticky-cta"><a href="tel:+14039758453">Call</a><a href="sms:+14039758453?&amp;body=Hi!%20I%20need%20a%20handyman.%20">Text</a><a class="ghost" href="#book-form">Free quote</a></div>
+
 
 <footer>
   <div class="wrap">
     &copy; 2026 Handy Flash Services &middot; Calgary, Alberta &middot; $35/hour, 2-hour minimum<br>
+    Instagram: <a href="https://www.instagram.com/handyflash.ca" target="_blank" rel="noopener" style="color:var(--accent)">@handyflash.ca</a><br>
     <a href="tel:+14039758453" style="color:var(--accent);font-size:1.4rem;font-weight:800">(403) 975-8453</a> &middot; call or text<br>
-    <a href="mailto:handyflash.ca@gmail.com" style="color:var(--muted)">handyflash.ca@gmail.com</a>
+    <a href="mailto:handyflash.ca@gmail.com" style="color:var(--muted)">handyflash.ca@gmail.com</a><br>
+    <a href="https://www.google.com/maps?cid=9103868275780335645" target="_blank" rel="noopener" style="display:inline-block;margin-top:10px;padding:6px 14px;border:1px solid var(--accent);border-radius:999px;color:var(--accent);font-size:.85rem;text-decoration:none">We&rsquo;re on Google ★ 5.0</a>
   </div>
 </footer>
 
