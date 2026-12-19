@@ -8,6 +8,7 @@
 <meta property="og:description" content="TV mounting, furniture assembly, wall decor, curtain rods & small repairs in Calgary. $35/hour, 2-hour minimum, free quote.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://handyflashservices.github.io/handy-flash-services/">
+<meta property="og:image" content="https://handyflashservices.github.io/handy-flash-services/card-cover.jpg">
 <link rel="canonical" href="https://handyflashservices.github.io/handy-flash-services/">
 <link rel="icon" type="image/png" href="logo-square.png">
 <meta name="theme-color" content="#fdf9f1">
@@ -66,9 +67,22 @@ header{padding:30px 0 6px}
 .wordmark span{color:#ea580c}
 
 /* hero */
-.hero{padding-top:64px;padding-bottom:96px;text-align:center}
-.hero-grid{max-width:840px;margin:0 auto}
-.hero .sub{margin:24px auto 0;color:var(--muted);font-size:20px;max-width:52ch}
+.hero{padding-top:56px;padding-bottom:96px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero .sub{margin:24px 0 0;color:var(--muted);font-size:20px;max-width:52ch}
+.hero-card{margin:0}
+.hero-card img{display:block;width:100%;height:auto;border-radius:28px;
+  border:1px solid var(--line);box-shadow:0 28px 64px rgba(249,115,22,.16),0 12px 32px rgba(20,19,16,.08)}
+
+/* icon cards */
+.card-grid{margin-top:64px;display:grid;grid-template-columns:repeat(6,1fr);gap:24px}
+.card-grid figure{grid-column:span 2;margin:0}
+.card-grid figure:nth-child(4){grid-column:2/span 2}
+.card-grid figure:nth-child(5){grid-column:4/span 2}
+.card-grid img{display:block;width:100%;height:auto;border-radius:24px;
+  border:1px solid var(--line);box-shadow:0 16px 40px rgba(249,115,22,.12),0 8px 24px rgba(20,19,16,.06);
+  transition:transform .2s,box-shadow .2s}
+.card-grid figure:hover img{transform:translateY(-4px);box-shadow:0 24px 48px rgba(249,115,22,.18),0 12px 28px rgba(20,19,16,.08)}
 .hero-price{margin:36px 0 8px;font-size:20px;font-weight:600}
 .hero-price strong{font-family:Nunito,ui-rounded,Inter,sans-serif;font-size:34px;font-weight:900;letter-spacing:-.02em}
 .hero-price span{color:var(--muted);font-weight:500}
@@ -180,7 +194,12 @@ footer .wordmark{color:#f5f2ea;font-size:22px}
 @media(max-width:900px){
   section{padding:72px 0}
   nav{display:none}
-  .hero{padding-top:40px;padding-bottom:72px}
+  .hero{padding-top:36px;padding-bottom:72px;text-align:center}
+  .hero-grid{grid-template-columns:1fr;gap:40px}
+  .hero .sub{margin-left:auto;margin-right:auto}
+  .hero-card{max-width:520px;margin:0 auto;width:100%}
+  .card-grid{grid-template-columns:1fr;gap:20px;margin-top:48px}
+  .card-grid figure,.card-grid figure:nth-child(4),.card-grid figure:nth-child(5){grid-column:auto;max-width:520px;margin:0 auto;width:100%}
   .about-grid,.book-grid{grid-template-columns:1fr;gap:44px}
   .svc-grid,.rev-grid{grid-template-columns:1fr}
   .pricing{margin:0 12px;padding:64px 0;border-radius:28px}
@@ -233,6 +252,7 @@ footer .wordmark{color:#f5f2ea;font-size:22px}
       <a class="btn" href="#book-form">Book Now</a>
       <p class="hero-note">Free quote — I usually reply within a few hours.</p>
     </div>
+    <figure class="hero-card"><img src="card-cover.jpg" alt="HandyFlash Handyman Services in Calgary — furniture assembly, TV mounting, pictures and mirrors, curtains and blinds, fitness equipment and small home repairs, $35 per hour" width="1200" height="900"></figure>
   </div>
   <div class="trust">
     <div><span class="stars">★★★★★</span> <strong>5.0 on Google</strong></div>
@@ -253,6 +273,13 @@ footer .wordmark{color:#f5f2ea;font-size:22px}
     <div class="svc"><div class="num">04</div><h3>Curtain Rods &amp; Blinds</h3><p>Measured, level and solid — even on high ceilings. Rods, tracks and window blinds installed right.</p></div>
     <div class="svc"><div class="num">05</div><h3>Fitness Equipment</h3><p>Treadmills, benches, racks and home gym gear — assembled correctly and safely, ready to use.</p></div>
     <div class="svc"><div class="num">06</div><h3>Small Repairs</h3><p>Handles, hinges, caulking, drywall touch-ups — the little jobs that pile up around the house. Just ask.</p></div>
+  </div>
+  <div class="card-grid">
+    <figure><img src="card-tv.jpg" alt="TV mounting in Calgary — level, secure and clean, $35 per hour" width="1200" height="900" loading="lazy"></figure>
+    <figure><img src="card-bed.jpg" alt="Bed assembly in Calgary, $35 per hour" width="1200" height="900" loading="lazy"></figure>
+    <figure><img src="card-desk.jpg" alt="Desk assembly in Calgary, $35 per hour" width="1200" height="900" loading="lazy"></figure>
+    <figure><img src="card-bookshelf.jpg" alt="Bookshelf assembly in Calgary, $35 per hour" width="1200" height="900" loading="lazy"></figure>
+    <figure><img src="card-gallery.jpg" alt="Gallery wall and picture hanging in Calgary, $35 per hour" width="1200" height="900" loading="lazy"></figure>
   </div>
 </div></section>
 
