@@ -44,14 +44,28 @@ section{padding:112px 0}
   transition:transform .2s,box-shadow .2s;box-shadow:0 8px 24px rgba(249,115,22,.35)}
 .btn:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(249,115,22,.42)}
 
-/* header */
-header{padding:28px 0}
-.head{display:flex;align-items:center;justify-content:space-between;gap:24px}
+/* header — poster-style logo left, Calgary pin right */
+header{padding:30px 0 6px}
+.head{display:flex;align-items:flex-start;justify-content:space-between;gap:24px}
+.logo-lockup{display:block;text-decoration:none;line-height:1;flex:0 1 auto;min-width:0}
+.logo-roof{display:block;width:min(300px,52vw);height:auto;margin-left:6px}
+.logo-name{display:block;font-family:Nunito,ui-rounded,Inter,sans-serif;font-weight:900;
+  font-size:clamp(38px,5.2vw,58px);letter-spacing:-.035em;font-style:italic;
+  transform:skewX(-5deg);transform-origin:left bottom;white-space:nowrap;color:var(--ink)}
+.logo-name .flash{color:#f97316}
+.logo-bolt{display:block;width:min(330px,56vw);height:16px;margin-top:2px}
+.logo-sub{display:flex;align-items:center;gap:14px;margin-top:8px;
+  font-size:clamp(11px,1.5vw,15px);font-weight:700;letter-spacing:.42em;color:#57534a;white-space:nowrap}
+.logo-sub::before,.logo-sub::after{content:"";height:3px;width:34px;background:#f97316;border-radius:2px;flex:none}
+.calgary-mark{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding-top:14px;flex:none}
+.calgary-top{display:flex;align-items:center;gap:10px}
+.calgary-pin{width:clamp(28px,3.4vw,40px);height:auto;flex:none;filter:drop-shadow(0 4px 10px rgba(249,115,22,.45))}
+.calgary-word{font-family:Nunito,ui-rounded,Inter,sans-serif;font-weight:900;
+  font-size:clamp(24px,3.4vw,38px);letter-spacing:.06em;color:var(--ink);line-height:1}
+.calgary-bar{width:64%;height:6px;margin-left:calc(clamp(28px,3.4vw,40px) + 10px);
+  background:#f97316;border-radius:3px;box-shadow:0 3px 12px rgba(249,115,22,.55)}
 .wordmark{font-family:Nunito,ui-rounded,Inter,sans-serif;font-weight:900;font-size:19px;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
 .wordmark span{color:#ea580c}
-nav{display:flex;gap:36px}
-nav a{text-decoration:none;font-size:15px;font-weight:500;color:var(--muted)}
-nav a:hover{color:var(--ink)}
 
 /* hero */
 .hero{padding-top:72px;padding-bottom:112px}
@@ -161,6 +175,20 @@ footer .wordmark{color:#f5f2ea;font-size:22px}
 .foot-google:hover{border-color:var(--accent);color:var(--accent)}
 .foot-copy{margin-top:48px;padding-top:28px;border-top:1px solid #2a2822;color:#7d7769;font-size:14px}
 
+@media(max-width:640px){
+  header{padding:22px 0 2px}
+  .head{gap:12px}
+  .logo-roof{width:168px}
+  .logo-name{font-size:34px}
+  .logo-bolt{width:182px;height:12px}
+  .logo-sub{font-size:9.5px;letter-spacing:.30em;gap:8px;margin-top:6px}
+  .logo-sub::before,.logo-sub::after{width:20px}
+  .calgary-mark{padding-top:10px;gap:7px}
+  .calgary-top{gap:7px}
+  .calgary-pin{width:25px}
+  .calgary-word{font-size:21px}
+  .calgary-bar{height:5px;margin-left:32px}
+}
 @media(max-width:900px){
   section{padding:72px 0}
   nav{display:none}
@@ -181,11 +209,33 @@ footer .wordmark{color:#f5f2ea;font-size:22px}
 <body id="book">
 
 <header><div class="wrap head">
-  <a class="wordmark" href="#">Handy <span>Flash</span> Services</a>
-  <nav>
-    <a href="#services">Services</a><a href="#work">Work</a>
-    <a href="#pricing">Pricing</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a>
-  </nav>
+  <a class="logo-lockup" href="#" aria-label="HandyFlash Handyman Services">
+    <svg class="logo-roof" viewBox="0 0 320 92" aria-hidden="true">
+      <path d="M14 84 L160 10 L306 84" fill="none" stroke="#f97316" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M52 84 L160 32 L268 84" fill="none" stroke="#141310" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".28"/>
+      <rect x="238" y="18" width="30" height="10" rx="3" fill="#f97316"/>
+      <path d="M246 28 V58" stroke="#f97316" stroke-width="13" stroke-linecap="round"/>
+      <g fill="#f97316">
+        <rect x="143" y="48" width="15" height="15" rx="2"/><rect x="164" y="48" width="15" height="15" rx="2"/>
+        <rect x="143" y="68" width="15" height="15" rx="2"/><rect x="164" y="68" width="15" height="15" rx="2"/>
+      </g>
+    </svg>
+    <span class="logo-name">Handy<span class="flash">Flash</span></span>
+    <svg class="logo-bolt" viewBox="0 0 340 18" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M4 6 H282 L258 17 L270 8 H4 Z" fill="#f97316"/>
+    </svg>
+    <span class="logo-sub">HANDYMAN SERVICES</span>
+  </a>
+  <div class="calgary-mark" aria-label="Calgary">
+    <div class="calgary-top">
+      <svg class="calgary-pin" viewBox="0 0 48 60" aria-hidden="true">
+        <path d="M24 58 C24 58 4 34 4 20 A20 20 0 1 1 44 20 C44 34 24 58 24 58Z" fill="#f97316"/>
+        <circle cx="24" cy="20" r="8.5" fill="#fdf9f1"/>
+      </svg>
+      <span class="calgary-word">CALGARY</span>
+    </div>
+    <div class="calgary-bar"></div>
+  </div>
 </div></header>
 
 <div class="wrap hero">
